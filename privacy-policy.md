@@ -27,4 +27,4 @@ Turn the extension off in **Settings → Apps → Safari → Extensions**, or di
 
 ## Contact
 
-Questions about this policy: use the App Store Connect support contact listed for Gym POS Helper.
+Questions about this policy: see [Gym POS Helper Support](https://mattreidarnold.github.io/gym-pos-helper-public/support.html).

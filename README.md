@@ -1,7 +1,8 @@
 # Gym POS Helper public pages
 
-Public privacy policy for **Gym POS Helper**.
+Public pages for **Gym POS Helper**.
 
-App Store URL: https://mattreidarnold.github.io/gym-pos-helper-public/
+- Privacy Policy: https://mattreidarnold.github.io/gym-pos-helper-public/
+- Support: https://mattreidarnold.github.io/gym-pos-helper-public/support.html
 
-This repository contains only the public policy. Application source stays in the private `tlg-ipad-helper` repo. When the policy changes, copy the updated text here.
+Application source stays in the private `tlg-ipad-helper` repo. When these pages change, copy the updated text here.
